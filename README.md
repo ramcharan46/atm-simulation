@@ -1,4 +1,4 @@
-# ATM Simulation
+# ATM Simulation — PRO-C100
 
 Uses an `Atm` class to simulate checking a fixed balance or withdrawing an amount in a single terminal session.
 
